@@ -1,0 +1,25 @@
+﻿baseURL: "https://haripcs.github.io/"
+locale: "en-us"
+title: "My Notebook"
+theme: ["PaperMod"]
+
+caches:
+  images:
+    dir: :cacheDir/images
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+  TocOpen: false
+  ShowPostNavLinks: true
+  homeInfoParams:
+    Title: "Beyond the Terminal"
+    Content: "Exploring technology and everything in between."
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
