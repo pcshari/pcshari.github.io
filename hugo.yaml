@@ -1,7 +1,8 @@
-﻿baseURL: "https://pcshari.github.io/"
+baseURL: "https://pcshari.github.io/"
 locale: "en-us"
 title: "My Notebook"
 theme: ["PaperMod"]
+copyright: "© 2026 Hari Krishna P C S · Content licensed under CC BY 4.0"
 
 caches:
   images:
@@ -12,6 +13,31 @@ markup:
     renderer:
       unsafe: true
 
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+menu:
+  main:
+    - identifier: archives
+      name: Archives
+      url: /archives/
+      weight: 10
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 20
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 30
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 40
+
 params:
   defaultTheme: auto
   ShowReadingTime: true
@@ -19,12 +45,31 @@ params:
   ShowToc: true
   TocOpen: false
   ShowPostNavLinks: true
+  ShowShareButtons: true
+  ShowBreadCrumbs: true
+  ShowLastMod: true
+  images:
+    - /og-banner.png
+
+  assets:
+    favicon: "/favicon.svg"
+    favicon16x16: "/favicon-16x16.png"
+    favicon32x32: "/favicon-32x32.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+
+  editPost:
+    URL: "https://github.com/pcshari/pcshari.github.io/blob/main/content"
+    Text: "View Source / Suggest Edits"
+    appendFilePath: true
+
   homeInfoParams:
     Title: "Beyond the Terminal"
     Content: "Exploring technology and everything in between."
 
-outputs:
-  home:
-    - HTML
-    - RSS
-    - JSON
+  socialIcons:
+    - name: github
+      url: "https://github.com/pcshari"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/hari-krishna-pcs/"
+    - name: rss
+      url: "/index.xml"
