@@ -2,7 +2,7 @@ baseURL: "https://pcshari.github.io/"
 locale: "en-us"
 title: "My Notebook"
 theme: ["PaperMod"]
-copyright: "© 2026 Hari Krishna P C S · Content licensed under CC BY 4.0"
+copyright: "Â© 2026 Hari Krishna P C S Â· Content licensed under CC BY 4.0"
 
 caches:
   images:
@@ -39,6 +39,7 @@ menu:
       weight: 40
 
 params:
+  author: "Hari Krishna P C S"
   defaultTheme: auto
   ShowReadingTime: true
   ShowCodeCopyButtons: true
