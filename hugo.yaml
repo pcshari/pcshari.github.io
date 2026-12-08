@@ -1,8 +1,9 @@
 baseURL: "https://pcshari.github.io/"
 locale: "en-us"
 title: "My Notebook"
+enableRobotsTXT: true
 theme: ["PaperMod"]
-copyright: "Â© 2026 Hari Krishna P C S Â· Content licensed under CC BY 4.0"
+copyright: "Ã‚Â© 2026 Hari Krishna P C S Ã‚Â· Content licensed under CC BY 4.0"
 
 caches:
   images:
